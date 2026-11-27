@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Micro Traffic — Privacy Policy</title>
-<meta name="description" content="Privacy Policy of the Android game Micro Traffic (com.microtraffic.game). The game collects no personal data.">
+<meta name="description" content="Privacy Policy of the Android game Micro Traffic (com.microtraffic.game). Progress is stored locally; ads and analytics run via Google AdMob and Firebase.">
 <style>
   :root {
     --bg: #ffffff;
@@ -60,7 +60,7 @@
 
 <header>
   <h1>Micro Traffic — Privacy Policy<br><span lang="ru">Политика конфиденциальности</span></h1>
-  <p class="meta">Android app <code>com.<wbr>microtraffic.<wbr>game</code> · Last updated / Обновлено: 12 October 2026 / 12.10.2026</p>
+  <p class="meta">Android app <code>com.<wbr>microtraffic.<wbr>game</code> · Last updated / Обновлено: 26 November 2026 / 26.11.2026</p>
   <nav class="lang" aria-label="Language / Язык">
     <a href="#english" id="nav-en">English</a>
     <a href="#russian" id="nav-ru">Русский</a>
@@ -71,55 +71,88 @@
 <section id="english" lang="en">
 
   <h2>Summary</h2>
-  <p>Micro Traffic (the “game”) <strong>does not collect, transmit or sell any personal data</strong>. The game has no accounts, no servers of its own, no advertising and no analytics. Everything the game remembers is stored <strong>only on your device</strong>.</p>
+  <p>Micro Traffic (“the game”) has no accounts and no servers of its own. Your game progress is stored <strong>only on your device</strong>. The game shows ads through <strong>Google AdMob</strong> and uses <strong>Google Firebase (Analytics and Crashlytics)</strong> to count usage and fix crashes. These Google services collect a limited set of technical data (listed below). We do not collect your name, e-mail, contacts, precise location or any other personal data that identifies you, and we do not sell data.</p>
 
   <h2>What is stored on your device</h2>
-  <p>So that you can continue where you left off, the game saves the following in its private app storage:</p>
+  <p>The game saves the following data locally (in the app's private storage) so that you can continue where you left off:</p>
   <ul>
-    <li>level progress, stars, your best Endless score and the local “Top Players” table;</li>
+    <li>level progress, stars, best Endless score and the local “Top Players” table;</li>
     <li>coins, boosters, lives and their timers;</li>
-    <li>Road Pass progress, unlocked skins and the record of purchases (to restore them);</li>
-    <li>settings: sound, music, vibration, skin, graphics quality and language;</li>
-    <li>the player name you type in Settings. It only labels your results in the local table on your device and is never sent anywhere.</li>
+    <li>Road Pass progress, daily rewards progress and unlocked skins;</li>
+    <li>settings (sound, music, vibration, skin, graphics quality, language, ad and analytics consent choices);</li>
+    <li>the player name you type in Settings. It is used only to label your results in the local table on your device and is never sent anywhere.</li>
   </ul>
-  <p>This data never leaves your device. You can delete it at any time with “Reset progress” in Settings, by clearing the app's storage in Android settings, or by uninstalling the game.</p>
+  <p>This data stays on your device. It is deleted when you use “Reset progress” in Settings, clear the app's storage, or uninstall the game.</p>
+
+  <h2>Advertising (Google AdMob)</h2>
+  <p>The game contains ads served by <strong>Google AdMob</strong> (Google LLC / Google Ireland Limited):</p>
+  <ul>
+    <li><strong>Rewarded ads</strong>: optional; you choose to watch one to get a reward (for example, x2 coins, an extra life, a revive).</li>
+    <li><strong>Interstitial ads</strong>: full-screen ads shown between levels. They are switched off if you buy “Remove ads”.</li>
+  </ul>
+  <p>To load and show ads, and to measure and prevent fraud, the AdMob SDK automatically collects and processes:</p>
+  <ul>
+    <li><strong>Advertising ID</strong> (Android advertising ID) and <strong>app set ID</strong>; the advertising ID is optional and can be reset or deleted by you (see below);</li>
+    <li><strong>IP address</strong> and the <strong>approximate location</strong> (country / region) derived from it; we do not request GPS or precise location;</li>
+    <li><strong>App interactions</strong> with ads and the app (for example app launch, taps, video views);</li>
+    <li><strong>Diagnostic information</strong> (crash logs, app launch time, performance and device / OS information).</li>
+  </ul>
+  <p>These data are used for advertising (including personalised ads where you allow them), analytics and fraud prevention, and are transmitted to Google over an encrypted (TLS) connection. We do not receive this data about you as an individual and do not sell it. How Google uses data from apps that use its services: <a href="https://policies.google.com/technologies/ads" rel="noopener">policies.google.com/technologies/ads</a> and <a href="https://policies.google.com/privacy" rel="noopener">policies.google.com/privacy</a>.</p>
+
+  <h3>Your choices</h3>
+  <ul>
+    <li><strong>Consent (EEA, United Kingdom, Switzerland).</strong> On first launch the game shows Google's consent form (Google User Messaging Platform, UMP). You can accept or decline personalised ads and the other purposes listed there. You can change the choice at any time in <strong>Settings → Ad privacy settings</strong> inside the game. If you decline, only non-personalised ads (or no ads, depending on the choice) will be shown.</li>
+    <li><strong>Android settings (all countries).</strong> You can reset your advertising ID or opt out of ads personalisation in <strong>Android Settings → Google → Ads</strong> (the path may differ by device). If you delete the advertising ID, apps receive a string of zeros instead of it.</li>
+    <li><strong>Ad settings in your Google account:</strong> <a href="https://myadcenter.google.com/" rel="noopener">myadcenter.google.com</a></li>
+    <li><strong>Remove ads:</strong> the in-app purchase “Remove ads” disables forced interstitial ads. Optional rewarded ads stay available so that you can still earn bonuses.</li>
+  </ul>
+
+  <h2>Analytics and crash reports (Firebase)</h2>
+  <p>With your consent where the law requires it (EEA, UK, Switzerland), and otherwise by default, the game uses <strong>Google Firebase Analytics</strong> and <strong>Firebase Crashlytics</strong> (Google LLC / Google Ireland Limited) to understand which features are used and to find and fix crashes. They collect:</p>
+  <ul>
+    <li><strong>App interactions and events</strong>: app opens, level start / win / crash, screens and features used, in-game purchases and ads events without payment details;</li>
+    <li><strong>Crash logs and diagnostics</strong>: stack traces, app state at the time of a crash, device model, OS version, performance data;</li>
+    <li><strong>Identifiers</strong>: a random Firebase installation ID / app instance ID and a Crashlytics installation UUID (they do not identify you personally and are replaced when you uninstall and reinstall the game or clear app data); on Android the advertising ID may be used if you have allowed it;</li>
+    <li><strong>Approximate location</strong> (country / city), derived by Google from the IP address; the IP address itself is not stored by Firebase Analytics.</li>
+  </ul>
+  <p>We do not send your name, e-mail, the player name you typed in Settings, contacts, or any other directly identifying information to Firebase. We use the data only to improve the game and fix errors. Firebase keeps event data for a limited time (we use the shortest retention setting available, 2 months), and the data are sent over an encrypted (HTTPS) connection. Details: <a href="https://firebase.google.com/support/privacy" rel="noopener">firebase.google.com/support/privacy</a>.</p>
+  <p>You can switch analytics and crash reporting off in <strong>Settings → Ad privacy settings</strong> (privacy choices) inside the game, where available. In the EEA, UK and Switzerland they are not started until you give consent.</p>
+
+  <h2>Purchases</h2>
+  <p>In-app purchases (coins, boosters, lives, skins, Road Pass, “Remove ads”, packs) are processed entirely by <strong>Google Play Billing</strong>. We never see or store your payment details. Google handles the transaction under the <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a> and the <a href="https://play.google.com/about/play-terms/" rel="noopener">Google Play Terms of Service</a>. The game only receives a confirmation that a purchase was made and stores it locally to grant the item and to restore non-consumable purchases.</p>
 
   <h2>What we do not do</h2>
   <ul>
     <li>We do not require an account, sign-in or registration.</li>
-    <li>We do not collect your name, e-mail, location, contacts, photos, advertising ID or device identifiers.</li>
-    <li>We do not use analytics, crash-reporting or tracking services, and we do not share data with third parties.</li>
-    <li>The game has no online leaderboard, chat or user-generated content. Results exist only on your device.</li>
+    <li>We do not collect your name, e-mail, contacts, photos or precise (GPS) location.</li>
+    <li>We do not sell your data and do not share it with anyone except the Google services described above.</li>
+    <li>The game has no online leaderboard or chat; results are stored locally only.</li>
   </ul>
 
-  <h2>In-app purchases</h2>
-  <p>The game is free to download. Optional in-app purchases (coins, boosters, lives, skins, Road Pass and packs) are processed entirely by <strong>Google Play Billing</strong>. We never see or store your payment details. Google carries out the transaction under the <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a> and the <a href="https://play.google.com/about/play-terms/" rel="noopener">Google Play Terms of Service</a>. The game only receives a confirmation that a purchase was made and stores it on your device to grant the item and to restore non-consumable purchases.</p>
-
-  <h2>Network access and permissions</h2>
-  <p>The game is fully playable offline. The app requests only the permissions below. Several of them are declared by system libraries the game is built with.</p>
+  <h2>Network and permissions</h2>
+  <p>The game is fully playable offline (ads and analytics simply do not load without a connection). The app requests only the permissions below. Several of them are declared by system libraries the game is built with.</p>
   <table>
     <thead><tr><th>Permission</th><th>Why</th></tr></thead>
     <tbody>
-      <tr><td><code>INTERNET</code></td><td>Required by Google Play Billing to complete a purchase. The game sends no other data over the internet.</td></tr>
-      <tr><td><code>ACCESS_<wbr>NETWORK_<wbr>STATE</code>, <code>ACCESS_<wbr>WIFI_<wbr>STATE</code></td><td>To read whether the device is online (so the shop can show “no connection”). The game only reads the connection state reported by Android; it does not read your Wi-Fi name or any network identifiers.</td></tr>
+      <tr><td><code>INTERNET</code></td><td>To communicate with Google Play Billing (purchases), Google AdMob (ads) and Firebase (analytics, crash reports).</td></tr>
+      <tr><td><code>ACCESS_<wbr>NETWORK_<wbr>STATE</code>, <code>ACCESS_<wbr>WIFI_<wbr>STATE</code></td><td>To detect whether the device is online (so the shop can show “no connection”). The game does not read your Wi-Fi name or network identifiers.</td></tr>
       <tr><td><code>com.android.<wbr>vending.<wbr>BILLING</code></td><td>To make purchases through Google Play.</td></tr>
+      <tr><td><code>com.google.<wbr>android.gms.<wbr>permission.AD_ID</code></td><td>Advertising ID permission used by Google AdMob as described above.</td></tr>
       <tr><td><code>VIBRATE</code></td><td>Haptic feedback (can be turned off in Settings).</td></tr>
-      <tr><td><code>WAKE_LOCK</code></td><td>Declared by a bundled file-handling library so file operations can finish with the screen off. The game does not use it for anything else.</td></tr>
+      <tr><td><code>WAKE_LOCK</code></td><td>Declared by a bundled library so background tasks can finish cleanly. The game does not use it for anything else.</td></tr>
     </tbody>
   </table>
-  <p>The game does <strong>not</strong> request access to your location, contacts, camera, microphone, photos, files or phone state.</p>
-
-  <h2>Advertising</h2>
-  <p>This version of the game contains no advertising and no third-party advertising or analytics SDKs. If an ad network is added in a future version, this policy will be updated <em>before</em> that version is released and will describe exactly which data that network processes.</p>
+  <p>The game does <strong>not</strong> request access to your precise (GPS) location, contacts, camera, microphone, photos, files or phone state.</p>
 
   <h2>Children</h2>
-  <p>The game does not knowingly collect any information from anyone, including children. It contains no social features and no advertising.</p>
+  <p>The game is intended for users aged <strong>13 and over</strong> and is not directed to children under 13. We do not knowingly collect personal data from children under 13. If you believe a child under 13 has used the game, contact us and we will help to remove the related data (see below).</p>
 
-  <h2>Your rights</h2>
-  <p>Because the game does not collect or store your data on any server, there is nothing for us to access, correct, export or delete on your behalf. All data lives on your device and is under your control (see “What is stored on your device”).</p>
+  <h2>Your rights and data deletion</h2>
+  <p>Depending on where you live (for example the EEA, UK, Switzerland, California), you may have the right to access, correct or delete data about you, to withdraw consent, and to object to processing. The game has no accounts, and the data in Firebase and AdMob is linked only to random device identifiers.</p>
+  <p>To stop and reset it: withdraw consent in <strong>Settings → Ad privacy settings</strong>, reset your advertising ID in Android settings, and clear the app's storage or uninstall the game (this creates a new random identifier; old event data expires under the retention period above). To request deletion of data associated with your device, write to the contact below and include the Firebase / advertising ID of your device if you know it. Your progress stored on the device is deleted by “Reset progress” or by uninstalling the game.</p>
 
   <h2>Changes to this policy</h2>
-  <p>If the policy changes, the new version will be published at this address and the date at the top of the page will be updated.</p>
+  <p>If this policy changes, the new version will be published at this address and the date at the top of the page will be updated.</p>
 
   <h2>Contact</h2>
   <p>Questions about this policy: <a href="mailto:fnkodirov@gmail.com">fnkodirov@gmail.com</a></p>
@@ -129,52 +162,85 @@
 <section id="russian" lang="ru">
 
   <h2>Коротко</h2>
-  <p>Micro Traffic («игра») <strong>не собирает, не передаёт и не продаёт персональные данные</strong>. В игре нет аккаунтов, собственных серверов, рекламы и аналитики. Всё, что игра запоминает, хранится <strong>только на вашем устройстве</strong>.</p>
+  <p>У Micro Traffic («игры») нет аккаунтов и собственных серверов. Прогресс хранится <strong>только на вашем устройстве</strong>. Игра показывает рекламу через <strong>Google AdMob</strong> и использует <strong>Google Firebase (Analytics и Crashlytics)</strong>, чтобы считать использование функций и исправлять сбои. Эти сервисы Google собирают ограниченный набор технических данных (перечислен ниже). Мы не собираем ваше имя, e-mail, контакты, точное местоположение и другие данные, которые прямо идентифицируют вас, и не продаём данные.</p>
 
   <h2>Что хранится на устройстве</h2>
-  <p>Чтобы вы могли продолжить с того же места, игра сохраняет в приватном хранилище приложения:</p>
+  <p>Чтобы вы могли продолжить с того же места, игра локально (в приватном хранилище приложения) сохраняет:</p>
   <ul>
     <li>прогресс по уровням, звёзды, лучший результат в Endless и локальную таблицу «Лучшие игроки»;</li>
     <li>монеты, бусты, жизни и их таймеры;</li>
-    <li>прогресс Road Pass, открытые скины и отметки о покупках (чтобы их можно было восстановить);</li>
-    <li>настройки: звук, музыку, вибрацию, скин, качество графики и язык;</li>
-    <li>имя игрока, введённое в настройках. Оно только подписывает ваши результаты в локальной таблице на устройстве и никуда не отправляется.</li>
+    <li>прогресс Road Pass, прогресс ежедневных наград и открытые скины;</li>
+    <li>настройки (звук, музыка, вибрация, скин, качество графики, язык, выбор согласий на рекламу и аналитику);</li>
+    <li>имя игрока, введённое в настройках. Оно используется только для подписи ваших результатов в локальной таблице на устройстве и никуда не отправляется.</li>
   </ul>
-  <p>Эти данные не покидают устройство. Их можно удалить в любой момент: «Сбросить прогресс» в настройках игры, очистка данных приложения в настройках Android или удаление игры.</p>
+  <p>Эти данные остаются на устройстве. Они удаляются при «Сбросить прогресс» в настройках, при очистке данных приложения или при удалении игры.</p>
+
+  <h2>Реклама (Google AdMob)</h2>
+  <p>В игре показывается реклама <strong>Google AdMob</strong> (Google LLC / Google Ireland Limited):</p>
+  <ul>
+    <li><strong>Рекламные ролики с наградой</strong>: необязательные; вы сами решаете посмотреть ролик ради награды (например, x2 монет, дополнительная жизнь, возрождение).</li>
+    <li><strong>Полноэкранная реклама между уровнями (interstitial)</strong>. Отключается покупкой «Без рекламы».</li>
+  </ul>
+  <p>Чтобы загрузить и показать рекламу, измерить её показ и предотвратить мошенничество, SDK AdMob автоматически собирает и обрабатывает:</p>
+  <ul>
+    <li><strong>рекламный идентификатор</strong> Android (Advertising ID) и <strong>идентификатор набора приложений</strong> (app set ID); рекламный идентификатор необязателен, его можно сбросить или удалить (см. ниже);</li>
+    <li><strong>IP-адрес</strong> и <strong>примерное местоположение</strong> (страна / регион), определяемое по нему; GPS и точное местоположение мы не запрашиваем;</li>
+    <li><strong>взаимодействия с рекламой и приложением</strong> (например, запуск приложения, нажатия, просмотры видео);</li>
+    <li><strong>диагностические данные</strong> (журналы сбоев, время запуска, производительность, сведения об устройстве и версии ОС).</li>
+  </ul>
+  <p>Данные используются для показа рекламы (включая персонализированную, если вы это разрешили), аналитики и предотвращения мошенничества и передаются Google по зашифрованному соединению (TLS). Мы не получаем эти данные о вас как о человеке и не продаём их. Как Google использует данные приложений, работающих с его сервисами: <a href="https://policies.google.com/technologies/ads" rel="noopener">policies.google.com/technologies/ads</a> и <a href="https://policies.google.com/privacy" rel="noopener">policies.google.com/privacy</a>.</p>
+
+  <h3>Ваш выбор</h3>
+  <ul>
+    <li><strong>Согласие (ЕЭЗ, Великобритания, Швейцария).</strong> При первом запуске игра показывает форму согласия Google (Google User Messaging Platform, UMP). Вы можете принять или отклонить персонализированную рекламу и другие перечисленные цели. Изменить выбор можно в любой момент в игре: <strong>Настройки → Настройки рекламы</strong>. При отказе показывается только неперсонализированная реклама (или реклама не показывается, в зависимости от выбора).</li>
+    <li><strong>Настройки Android (во всех странах).</strong> Сбросить рекламный идентификатор или отключить персонализацию рекламы можно в <strong>Настройки Android → Google → Реклама</strong> (путь может отличаться на разных устройствах). Если удалить рекламный идентификатор, приложения получат вместо него нули.</li>
+    <li><strong>Настройки рекламы в аккаунте Google:</strong> <a href="https://myadcenter.google.com/" rel="noopener">myadcenter.google.com</a></li>
+    <li><strong>Отключение рекламы:</strong> покупка «Без рекламы» отключает принудительную рекламу между уровнями. Необязательные ролики с наградой остаются доступными, чтобы вы могли получать бонусы.</li>
+  </ul>
+
+  <h2>Аналитика и отчёты о сбоях (Firebase)</h2>
+  <p>С вашего согласия там, где этого требует закон (ЕЭЗ, Великобритания, Швейцария), и по умолчанию в остальных странах игра использует <strong>Google Firebase Analytics</strong> и <strong>Firebase Crashlytics</strong> (Google LLC / Google Ireland Limited), чтобы понимать, какими функциями пользуются, и находить и исправлять сбои. Собираются:</p>
+  <ul>
+    <li><strong>взаимодействия и события</strong>: запуск приложения, начало / победа / авария на уровне, использованные экраны и функции, события покупок и рекламы без платёжных данных;</li>
+    <li><strong>журналы сбоев и диагностика</strong>: трассировки стека, состояние приложения в момент сбоя, модель устройства, версия ОС, показатели производительности;</li>
+    <li><strong>идентификаторы</strong>: случайный идентификатор установки Firebase / экземпляра приложения и UUID установки Crashlytics (они не идентифицируют вас лично и заменяются при переустановке игры или очистке данных); на Android может использоваться рекламный идентификатор, если вы это разрешили;</li>
+    <li><strong>примерное местоположение</strong> (страна / город), которое Google определяет по IP-адресу; сам IP-адрес Firebase Analytics не сохраняет.</li>
+  </ul>
+  <p>Мы не отправляем в Firebase ваше имя, e-mail, имя игрока из настроек, контакты и другие прямо идентифицирующие данные. Мы используем данные только для улучшения игры и исправления ошибок. Firebase хранит данные событий ограниченное время (мы используем минимальный доступный срок — 2 месяца), передача идёт по зашифрованному соединению (HTTPS). Подробнее: <a href="https://firebase.google.com/support/privacy" rel="noopener">firebase.google.com/support/privacy</a>.</p>
+  <p>Аналитику и отчёты о сбоях можно отключить в игре: <strong>Настройки → Настройки рекламы</strong> (выбор по конфиденциальности), если пункт доступен. В ЕЭЗ, Великобритании и Швейцарии они не запускаются, пока вы не дадите согласие.</p>
+
+  <h2>Покупки</h2>
+  <p>Встроенные покупки (монеты, бусты, жизни, скины, Road Pass, «Без рекламы», наборы) полностью обрабатывает <strong>Google Play Billing</strong>. Мы не видим и не храним ваши платёжные данные. Транзакцию выполняет Google в соответствии с <a href="https://policies.google.com/privacy" rel="noopener">Политикой конфиденциальности Google</a> и <a href="https://play.google.com/about/play-terms/" rel="noopener">Условиями использования Google Play</a>. Игра получает только подтверждение покупки и сохраняет его локально, чтобы выдать товар и восстановить непотребляемые покупки.</p>
 
   <h2>Чего мы не делаем</h2>
   <ul>
     <li>Не требуем аккаунт, вход или регистрацию.</li>
-    <li>Не собираем имя, e-mail, местоположение, контакты, фотографии, рекламный идентификатор и идентификаторы устройства.</li>
-    <li>Не используем аналитику, сервисы отчётов о сбоях и трекинга, не передаём данные третьим лицам.</li>
-    <li>В игре нет онлайн-рейтинга, чатов и пользовательского контента. Результаты существуют только на вашем устройстве.</li>
+    <li>Не собираем имя, e-mail, контакты, фотографии и точное (GPS) местоположение.</li>
+    <li>Не продаём ваши данные и не передаём их никому, кроме описанных выше сервисов Google.</li>
+    <li>В игре нет онлайн-рейтинга и чатов: результаты хранятся только локально.</li>
   </ul>
 
-  <h2>Встроенные покупки</h2>
-  <p>Игра бесплатна. Необязательные встроенные покупки (монеты, бусты, жизни, скины, Road Pass и наборы) полностью обрабатывает <strong>Google Play Billing</strong>. Мы не видим и не храним ваши платёжные данные. Транзакцию выполняет Google в соответствии с <a href="https://policies.google.com/privacy" rel="noopener">Политикой конфиденциальности Google</a> и <a href="https://play.google.com/about/play-terms/" rel="noopener">Условиями использования Google Play</a>. Игра получает только подтверждение покупки и сохраняет его на вашем устройстве, чтобы выдать товар и восстановить непотребляемые покупки.</p>
-
-  <h2>Доступ к сети и разрешения</h2>
-  <p>Игра полностью работает офлайн. Приложение запрашивает только перечисленные ниже разрешения. Часть из них объявлена системными библиотеками, на которых построена игра.</p>
+  <h2>Сеть и разрешения</h2>
+  <p>Игра работает офлайн (без сети реклама и аналитика просто не загружаются). Приложение запрашивает только перечисленные ниже разрешения. Часть из них объявлена системными библиотеками, на которых построена игра.</p>
   <table>
     <thead><tr><th>Разрешение</th><th>Зачем</th></tr></thead>
     <tbody>
-      <tr><td><code>INTERNET</code></td><td>Нужно Google Play Billing, чтобы завершить покупку. Других данных игра по интернету не отправляет.</td></tr>
-      <tr><td><code>ACCESS_<wbr>NETWORK_<wbr>STATE</code>, <code>ACCESS_<wbr>WIFI_<wbr>STATE</code></td><td>Чтобы узнать, есть ли подключение (магазин показывает «нет соединения»). Игра только читает состояние соединения, которое сообщает Android; название Wi-Fi сети и сетевые идентификаторы она не читает.</td></tr>
+      <tr><td><code>INTERNET</code></td><td>Для связи с Google Play Billing (покупки), Google AdMob (реклама) и Firebase (аналитика, отчёты о сбоях).</td></tr>
+      <tr><td><code>ACCESS_<wbr>NETWORK_<wbr>STATE</code>, <code>ACCESS_<wbr>WIFI_<wbr>STATE</code></td><td>Чтобы определить наличие подключения (магазин показывает «нет соединения»). Игра не читает название Wi-Fi сети и сетевые идентификаторы.</td></tr>
       <tr><td><code>com.android.<wbr>vending.<wbr>BILLING</code></td><td>Для покупок через Google Play.</td></tr>
+      <tr><td><code>com.google.<wbr>android.gms.<wbr>permission.AD_ID</code></td><td>Рекламный идентификатор, используемый Google AdMob, как описано выше.</td></tr>
       <tr><td><code>VIBRATE</code></td><td>Тактильный отклик (отключается в настройках).</td></tr>
-      <tr><td><code>WAKE_LOCK</code></td><td>Объявлено встроенной библиотекой работы с файлами, чтобы файловые операции завершались при выключенном экране. Игра не использует его ни для чего другого.</td></tr>
+      <tr><td><code>WAKE_LOCK</code></td><td>Объявлено встроенной библиотекой для корректного завершения фоновых операций. Игра не использует его ни для чего другого.</td></tr>
     </tbody>
   </table>
-  <p>Игра <strong>не</strong> запрашивает доступ к местоположению, контактам, камере, микрофону, фотографиям, файлам и состоянию телефона.</p>
-
-  <h2>Реклама</h2>
-  <p>В этой версии игры нет рекламы и сторонних рекламных или аналитических SDK. Если в будущей версии появится рекламная сеть, эта политика будет обновлена <em>до</em> выпуска такой версии и точно опишет, какие данные обрабатывает сеть.</p>
+  <p>Игра <strong>не</strong> запрашивает доступ к точному (GPS) местоположению, контактам, камере, микрофону, фотографиям, файлам и состоянию телефона.</p>
 
   <h2>Дети</h2>
-  <p>Игра сознательно не собирает информацию ни от кого, включая детей. В ней нет социальных функций и рекламы.</p>
+  <p>Игра предназначена для пользователей <strong>от 13 лет</strong> и не ориентирована на детей младше 13. Мы сознательно не собираем персональные данные детей младше 13 лет. Если вы считаете, что ребёнок младше 13 лет пользовался игрой, напишите нам, и мы поможем удалить связанные данные (см. ниже).</p>
 
-  <h2>Ваши права</h2>
-  <p>Поскольку игра не собирает и не хранит ваши данные на сервере, нам нечего открывать, исправлять, выгружать или удалять по вашему запросу. Все данные находятся на вашем устройстве и под вашим контролем (см. «Что хранится на устройстве»).</p>
+  <h2>Ваши права и удаление данных</h2>
+  <p>В зависимости от страны проживания (например, ЕЭЗ, Великобритания, Швейцария, Калифорния) вы можете иметь право на доступ к данным о вас, их исправление или удаление, отзыв согласия и возражение против обработки. В игре нет аккаунтов, а данные в Firebase и AdMob связаны только со случайными идентификаторами устройства.</p>
+  <p>Чтобы остановить и сбросить их: отзовите согласие в <strong>Настройки → Настройки рекламы</strong>, сбросьте рекламный идентификатор в настройках Android и очистите данные приложения или удалите игру (будет создан новый случайный идентификатор; старые данные событий удаляются по истечении срока хранения, указанного выше). Чтобы запросить удаление данных, связанных с вашим устройством, напишите по контакту ниже и, если знаете, укажите идентификатор Firebase / рекламный идентификатор устройства. Прогресс на устройстве удаляется кнопкой «Сбросить прогресс» или удалением игры.</p>
 
   <h2>Изменения политики</h2>
   <p>При изменении политики новая версия будет опубликована по этому адресу, а дата вверху страницы обновлена.</p>
